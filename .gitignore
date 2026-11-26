@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android
+*.aab
+*.ap_
+*.dex
+*.class
+
+# 密钥/签名（不要提交）
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# 系统/临时
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
